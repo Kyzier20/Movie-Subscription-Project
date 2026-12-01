@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinema Scout</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Cinema Scout</h1>
+        <p>Find nearby theaters. Save on every screening.</p>
+    </header>
+
+    <main>
+        <section class="search-section">
+            <h2>Find Nearby Cinemas</h2>
+            <form id="cinema-form">
+                <label for="radius">Select search radius:</label>
+                <select id="radius">
+                    <option value="5000">Within 3 miles (5 km)</option>
+                    <option value="10000" selected>Within 6 miles (10 km)</option>
+                    <option value="25000">Within 15 miles (25 km)</option>
+                    <option value="40000">Within 25 miles (40 km)</option>
+                </select>
+                <button type="submit" id="findBtn">Find Cinemas Near Me</button>
+            </form>
+            <p id="status"></p>
+        </section>
+
+        <section class="cinema-card" aria-live="polite">
+            <h2 id="cinema-name">Discover a theater</h2>
+            <p>Address: <span id="address"></span></p>
+            <p>Rating: <span id="rating"></span></p>
+            <div id="cinemasList"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Powered by Google Places API &bull; <a href="Movies.html">Movie Savings Home</a></p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

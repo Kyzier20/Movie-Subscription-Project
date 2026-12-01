@@ -1,35 +1,44 @@
-<!DOCTYPE html> 
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <link rel="stylesheet" href="style.css"> 
-    <title> Movie Savings</title>
-</head> 
-<body> 
-    <section class="card">
-    <h1>Which Movie Subscription is Right for You?</h1>
-    <p> This site provides information about the different movie theather subscription options and a summary of the money you save with each visit.</p>
-    <label for="theather">What do you spend the most money on when going to the movies: tickets, concessions, or both?</label>
-            <input type="text" id="theather" placeholder="Enter your choice">
+    <meta charset="UTF-8">
+    <title>Movie Savings</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="amcbody">
+
+    <section class="amcTiers quiz-card">
+        <h1>Which Movie Subscription is Right for You?</h1>
+        <p>This site provides information about the different movie theater subscription options and a summary of the money you save with each visit.</p>
+        <div class="quiz-controls">
+            <label for="theather">What do you spend the most money on when going to the movies: tickets, concessions, or both?</label>
+            <input type="text" id="theather" placeholder="Enter your choice (tickets, concessions, or both)">
             <button id="checkButton">Check Choice</button>
-         <p id="result"></p>
-        <script src="Movie.js"></script>
+        </div>
+        
+        <p id="result"></p>
     </section>
-    <div class="card-container"> 
-        <section class="amcCard">
+
+    <div class="card-container">
+        <section class="theaterTiers">
             <h2>AMC</h2>
-            <li><a href="AMC.html">AMC Stubs</a></li>
             <img src="https://tse4.mm.bing.net/th/id/OIP.3kwXgGwRWv_DOyhgVbh3VAAAAA?r=0&pid=Api&h=220&P=0" alt="AMC Logo">
+            <a class="card-btn" href="AMC.html">AMC Stubs</a>
         </section>
-        <section class="cinemarkCard">
+
+        <section class="cinemarkTiers">
             <h2>Cinemark</h2>
-            <li><a href="Cinemark.html">Cinemark Movie Club</a></li>
             <img src="https://tse2.mm.bing.net/th/id/OIP.bxpRGWmDIPs6G8XxcRJ7cQHaEK?r=0&pid=Api&h=220&P=0" alt="Cinemark Logo">
+            <a class="card-btn" href="Cinemark.html">Cinemark Movie Club</a>
         </section>
-        <section class="regalCard">
+
+        <section class="regalTiers">
             <h2>Regal</h2>
-            <li><a href="Regal.html">Regal Unlimited</a></li>
             <img src="https://tse2.mm.bing.net/th/id/OIP.mobFDDfJKSzRuqxfhZ3oIgHaEA?r=0&pid=Api&h=220&P=0" alt="Regal Logo">
+            <a class="card-btn" href="Regal.html">Regal Unlimited</a>
         </section>
     </div>
-    </ul>
+
+    <script src="Movie.js"></script>
 </body>
+</html>
