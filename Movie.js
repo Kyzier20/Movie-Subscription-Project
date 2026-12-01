@@ -66,19 +66,3 @@ function updateTotalDisplay() {
     // Math.max prevents "-$0.00" due to floating-point rounding
     totalAmountDisplay.textContent = `$${Math.max(0, totalSpent).toFixed(2)}`;
 } 
-const API_KEY = "YOUR_GOOGLE_MAPS_API_KEY";
-
-const form = document.querySelector("#cinema-form");
-const radiusSelect = document.querySelector("#radius");
-const statusText = document.querySelector("#status");
-const cinemaName = document.querySelector("#cinema-name");
-const address = document.querySelector("#address");
-const rating = document.querySelector("#rating");
-const cinemasList = document.querySelector("#cinemasList");
-
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
-
-    const selectedRadius = Number(radiusSelect.value);
-    cinemasList.innerHTML = "";
-});
